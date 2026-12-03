@@ -1,0 +1,8 @@
+.git
+.github
+.venv
+__pycache__
+target
+logs
+reports
+requirements-dev.txt
