@@ -1,0 +1,5 @@
+station_id,name,bikes_available,docks_available
+1,Gare Saint-Jean,5,10
+2,Quinconces,0,12
+3,Chartrons,8,0
+4,Victoire,0,0
